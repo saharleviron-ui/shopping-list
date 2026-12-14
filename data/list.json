@@ -5,11 +5,11 @@
    "id": "mxj601c2datkz",
    "n": "אצבעות גבינה",
    "c": "other",
-   "q": 2,
-   "done": true,
+   "q": 1,
+   "done": false,
    "by": "סהר",
    "at": 1797004363970,
-   "doneAt": 1797259356382
+   "doneAt": null
   },
   {
    "id": "mxj634ymizzw1",
@@ -561,6 +561,6 @@
    ]
   }
  ],
- "updatedAt": "2026-12-14T14:42:37.928Z",
+ "updatedAt": "2026-12-14T14:42:46.329Z",
  "updatedBy": "סהר"
 }
